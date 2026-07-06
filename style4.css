@@ -1,0 +1,11 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.box{
+    width:250px;
+    padding:20px;
+    margin:20px;
+    border:3px solid blue;
+    background-color:lightgray;
+}

@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    font-family:"Times New Roman", serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.equation{
+    display:flex;
+    align-items:center;
+    font-size:70px;
+}
+
+.fraction{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin:0 20px;
+}
+
+.line{
+    width:150px;
+    border-top:3px solid black;
+    margin:5px 0;
+}
+
+.top,
+.bottom{
+    font-style:italic;
+}
+
+.equal{
+    margin:0 20px;
+}
+
+.c{
+    font-style:italic;
+    margin-right:20px;
+}

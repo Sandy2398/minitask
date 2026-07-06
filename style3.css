@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, sans-serif;
+    padding:20px;
+}
+
+div{
+    width:250px;
+    padding:15px;
+    margin:10px;
+    border:2px solid black;
+    background-color:#f2f2f2;
+}
+
+.default{
+    cursor: default;
+}
+
+.pointer{
+    cursor: pointer;
+}
+
+.crosshair{
+    cursor: crosshair;
+}
+
+.text{
+    cursor: text;
+}
+
+.move{
+    cursor: move;
+}
+
+.wait{
+    cursor: wait;
+}
+
+.help{
+    cursor: help;
+}
+
+.not-allowed{
+    cursor: not-allowed;
+}
+
+.grab{
+    cursor: grab;
+}
+
+.zoom-in{
+    cursor: zoom-in;
+}

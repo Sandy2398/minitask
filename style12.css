@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+    flex-direction: row-reverse;   /* Reverse the order of items */
+}
+
+.container div{
+    width: 80px;
+    height: 80px;
+    margin: 10px;
+    background: lightblue;
+    text-align: center;
+    line-height: 80px;
+    font-size: 24px;
+}

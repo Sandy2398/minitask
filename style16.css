@@ -1,0 +1,8 @@
+.box{
+    width: 120px;
+    height: 80px;
+    background: lightblue;
+
+    position: absolute;
+    right: 0;
+}

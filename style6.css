@@ -1,0 +1,15 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.box{
+    width:150px;
+    height:100px;
+    background-color:skyblue;
+    border:2px solid black;
+    text-align:center;
+    line-height:100px;
+
+
+    transform: translate(100px, 50px);
+}
